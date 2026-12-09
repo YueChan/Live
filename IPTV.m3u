@@ -173,7 +173,7 @@ rtp://239.3.1.91:4120
 rtp://239.3.1.92:4120
 #EXTINF:-1 tvg-id="377" tvg-name="家庭影院" group-title="数字" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221226034/10000100000000060000000000285685_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",家庭影院
 rtp://239.3.1.93:4120
-EXTINF:-1 tvg-id="372" tvg-name="红色影院" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/IPTV_HongSeYingYuan.png" group-title="数字" zz-definition="HD" zz-raw-name="高网",红色影院
+EXTINF:-1 tvg-id="372" tvg-name="红色影院" group-title="数字",红色影院
 rtp://239.3.1.88:4120
 #EXTINF:-1 tvg-id="378" tvg-name="星影" group-title="数字" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221226029/10000100000000060000000000285686_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",星影高清
 rtp://239.3.1.94:4120
