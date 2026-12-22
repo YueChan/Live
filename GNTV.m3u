@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="港台频道",中天新闻
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 #EXTINF:-1 group-title="港台频道",TVBS-Asia
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 group-title="港台频道",TVBS新闻
