@@ -3,8 +3,16 @@
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 group-title="港台频道",TVBS新闻
 http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
+#EXTINF:-1 tvg-id="非凡新闻" group-title="港台频道",非凡新闻
+http://167.88.62.43:64018/0.ts
+#EXTINF:-1 tvg-id="寰宇新闻" group-title="港台频道",寰宇新闻
+https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
 #EXTINF:-1 group-title="港台频道",ViuTV
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
+#EXTINF:-1 tvg-id="翡翠台" group-title="港台频道",翡翠台
+http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="明珠台" group-title="港台频道",明珠台
+http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="港台频道",中视菁采
 http://167.88.62.43:64009/0.ts
 #EXTINF:-1 group-title="港台频道",TVB星河
@@ -311,5 +319,3 @@ https://hls.nntv.cn/nnlive/WLSH_24.m3u8
 http://hls.nntv.cn/nnlive/YSYL_244.m3u8
 #EXTINF:-1 group-title="地方频道",文化影视
 http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
-#EXTINF:-1 group-title="地方频道",文成综合
-http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
